@@ -1715,3 +1715,22 @@ h2 em,
     bottom: 1.25rem;
   }
 }
+
+/* Portfolio visual signature */
+
+.signature-section {
+  padding: 2rem 0 4rem;
+}
+
+.signature-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(25, 25, 22, 0.12);
+}
+
+@media (max-width: 600px) {
+  .signature-section {
+    padding: 1.5rem 0 2.5rem;
+  }
+}
