@@ -1,5 +1,9 @@
+
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// https://astro.build/config
-export default defineConfig({});
+// GitHub Pages configuration
+export default defineConfig({
+  site: 'https://shaiksameershah.github.io',
+  base: '/portfolio',
+});
