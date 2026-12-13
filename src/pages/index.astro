@@ -6,6 +6,7 @@ import Layout from '../layouts/Layout.astro';
 <Layout>
   <div id="top"></div>
 
+  <!-- HERO -->
   <section class="hero">
     <div class="hero-grain" aria-hidden="true"></div>
 
@@ -55,6 +56,7 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
+  <!-- ABOUT -->
   <section class="intro-band" id="about">
     <div class="section-wrap intro-layout">
       <div class="section-marker">
@@ -104,8 +106,10 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
+  <!-- AREAS OF PRACTICE -->
   <section class="practice-section" id="practice">
     <div class="section-wrap">
+
       <div class="section-heading-row">
         <div class="section-marker">
           <span>02</span>
@@ -119,51 +123,179 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <div class="practice-grid">
-        <article class="practice-item">
-          <span class="practice-no">01</span>
-          <h3>AI Product<br /><em>Management</em></h3>
-          <p>Turning emerging capabilities into products with clear users, outcomes, and accountability.</p>
-          <span class="practice-sign">↗</span>
-        </article>
 
-        <article class="practice-item">
-          <span class="practice-no">02</span>
-          <h3>Enterprise<br /><em>Data Products</em></h3>
-          <p>Designing reusable data capabilities, semantic layers, and experiences that make information useful.</p>
-          <span class="practice-sign">↗</span>
-        </article>
+        <!-- 01 AI PRODUCT MANAGEMENT -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">01</span>
+            <span class="practice-title">AI Product <em>Management</em></span>
+            <span class="practice-description">
+              Turning emerging capabilities into products with clear users,
+              outcomes, and accountability.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
 
-        <article class="practice-item">
-          <span class="practice-no">03</span>
-          <h3>Governance &<br /><em>Trust</em></h3>
-          <p>Connecting data quality, metadata, lineage, and controls to the decisions they are designed to support.</p>
-          <span class="practice-sign">↗</span>
-        </article>
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>AI product strategy and opportunity identification</li>
+              <li>Use-case discovery and prioritization</li>
+              <li>Product roadmaps and experimentation</li>
+              <li>AI adoption and value realization</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> AI product strategy,
+              opportunity assessment, product discovery, and roadmap development.
+            </p>
+          </div>
+        </details>
 
-        <article class="practice-item">
-          <span class="practice-no">04</span>
-          <h3>Agentic<br /><em>Systems</em></h3>
-          <p>Exploring how agents can operate responsibly within enterprise processes and decision boundaries.</p>
-          <span class="practice-sign">↗</span>
-        </article>
+        <!-- 02 ENTERPRISE DATA PRODUCTS -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">02</span>
+            <span class="practice-title">Enterprise <em>Data Products</em></span>
+            <span class="practice-description">
+              Designing reusable data capabilities, semantic layers, and
+              experiences that make information useful.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
 
-        <article class="practice-item">
-          <span class="practice-no">05</span>
-          <h3>Risk &<br /><em>Analytics</em></h3>
-          <p>Applying analytical thinking to complex, regulated, and high-consequence environments.</p>
-          <span class="practice-sign">↗</span>
-        </article>
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Enterprise data product strategy</li>
+              <li>Semantic layers and business-oriented data models</li>
+              <li>Metadata management and data discovery</li>
+              <li>Reference data and information architecture</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> Data product strategy,
+              semantic architecture, metadata operating models, and
+              self-service analytics enablement.
+            </p>
+          </div>
+        </details>
 
-        <article class="practice-item">
-          <span class="practice-no">06</span>
-          <h3>Operating<br /><em>Models</em></h3>
-          <p>Aligning people, processes, platforms, and measures so technology can deliver sustained value.</p>
-          <span class="practice-sign">↗</span>
-        </article>
+        <!-- 03 GOVERNANCE AND TRUST -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">03</span>
+            <span class="practice-title">Governance & <em>Trust</em></span>
+            <span class="practice-description">
+              Connecting data quality, metadata, lineage, and controls
+              to the decisions they are designed to support.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
+
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Enterprise data governance</li>
+              <li>Data quality and issue management</li>
+              <li>Data lineage and metadata management</li>
+              <li>Regulatory data governance and accountability</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> Governance strategy,
+              data quality operating models, control frameworks, and
+              regulatory data management.
+            </p>
+          </div>
+        </details>
+
+        <!-- 04 AGENTIC SYSTEMS -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">04</span>
+            <span class="practice-title">Agentic <em>Systems</em></span>
+            <span class="practice-description">
+              Exploring how agents can operate responsibly within
+              enterprise processes and decision boundaries.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
+
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Enterprise agentic AI use cases</li>
+              <li>Agent architecture and orchestration</li>
+              <li>Human-in-the-loop decision design</li>
+              <li>Agent governance, evaluation, and observability</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> Agentic AI opportunity
+              assessment, solution discovery, architecture discussions,
+              and governance design.
+            </p>
+          </div>
+        </details>
+
+        <!-- 05 RISK AND ANALYTICS -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">05</span>
+            <span class="practice-title">Risk & <em>Analytics</em></span>
+            <span class="practice-description">
+              Applying analytical thinking to complex, regulated,
+              and high-consequence environments.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
+
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Risk analytics and decision intelligence</li>
+              <li>Statistical modeling and quantitative methods</li>
+              <li>Model risk and analytical governance</li>
+              <li>Analytics product strategy</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> Analytics strategy,
+              risk-focused product discovery, model governance,
+              and decision-support capabilities.
+            </p>
+          </div>
+        </details>
+
+        <!-- 06 OPERATING MODELS -->
+        <details class="practice-card">
+          <summary>
+            <span class="practice-number">06</span>
+            <span class="practice-title">Operating <em>Models</em></span>
+            <span class="practice-description">
+              Aligning people, processes, platforms, and measures
+              so technology can deliver sustained value.
+            </span>
+            <span class="practice-arrow" aria-hidden="true">↗</span>
+          </summary>
+
+          <div class="practice-expanded">
+            <h3>What I focus on</h3>
+            <ul>
+              <li>Enterprise AI operating models</li>
+              <li>Capability and accountability design</li>
+              <li>Product operating models</li>
+              <li>Organizational alignment and execution</li>
+            </ul>
+            <p>
+              <strong>Typical engagements:</strong> AI operating model
+              assessment, capability alignment, organizational design,
+              and execution frameworks.
+            </p>
+          </div>
+        </details>
+
       </div>
     </div>
   </section>
 
+  <!-- SELECTED WORK -->
   <section class="work-section" id="work">
     <div class="section-wrap">
       <div class="section-heading-row">
@@ -222,7 +354,9 @@ import Layout from '../layouts/Layout.astro';
             <span class="kicker">Enterprise Data</span>
             <h3>Data Products & Semantic Foundations</h3>
           </div>
-          <p>Making trusted data easier to discover, understand, and use across business contexts.</p>
+          <p>
+            Making trusted data easier to discover, understand, and use across business contexts.
+          </p>
           <span class="row-arrow">↗</span>
         </article>
 
@@ -232,7 +366,9 @@ import Layout from '../layouts/Layout.astro';
             <span class="kicker">AI Product Development</span>
             <h3>From Experimentation to Product Capability</h3>
           </div>
-          <p>Building the conditions for AI initiatives to move beyond isolated proofs of concept.</p>
+          <p>
+            Building the conditions for AI initiatives to move beyond isolated proofs of concept.
+          </p>
           <span class="row-arrow">↗</span>
         </article>
 
@@ -242,7 +378,9 @@ import Layout from '../layouts/Layout.astro';
             <span class="kicker">Regulated Environments</span>
             <h3>Governance Built Into the Operating Model</h3>
           </div>
-          <p>Connecting controls, ownership, and evidence to the lifecycle of data and AI products.</p>
+          <p>
+            Connecting controls, ownership, and evidence to the lifecycle of data and AI products.
+          </p>
           <span class="row-arrow">↗</span>
         </article>
       </div>
@@ -254,6 +392,7 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
+  <!-- WRITING AND RESEARCH -->
   <section class="writing-section" id="writing">
     <div class="section-wrap">
       <div class="section-heading-row">
@@ -343,6 +482,7 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
+  <!-- INDEPENDENT CONSULTING -->
   <section class="consulting-section" id="consulting">
     <div class="section-wrap consulting-layout">
       <div class="section-marker">
@@ -375,11 +515,12 @@ import Layout from '../layouts/Layout.astro';
 
         <div class="consulting-details">
           <div class="rate-block">
-			<span class="kicker">Advisory Rate</span>
-			<strong>Engagement-based</strong>
-			<span class="rate-alt">Pricing tailored to scope, complexity and duration</span>
-		</div>
-
+            <span class="kicker">Advisory Rate</span>
+            <strong>Engagement-based</strong>
+            <span class="rate-alt">
+              Pricing tailored to scope, complexity, and duration
+            </span>
+          </div>
 
           <div class="availability-block">
             <span class="kicker">Availability</span>
@@ -405,6 +546,7 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section class="contact-section" id="contact">
     <div class="section-wrap contact-layout">
       <div class="section-marker">
