@@ -1,0 +1,92 @@
+
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Sameer S — AI, Data & Product',
+  description = 'An independent portfolio exploring the systems, products, and decisions behind enterprise AI.'
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#eee9df" />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Sameer Shaik, home">
+        <span class="wordmark-mark">S<span>.</span></span>
+        <span class="wordmark-name">Sameer Shaik</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#practice">Practice</a>
+        <a href="#work">Selected Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact" class="nav-contact">Get in Touch <span>↗</span></a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <a class="footer-wordmark" href="#top">Sameer Shaik<span>.</span></a>
+        <p>Thoughtful systems.<br />Better decisions.</p>
+        <a class="back-top" href="#top">Back to Top ↑</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© {new Date().getFullYear()} Sameer Shaik</span>
+        <span>Made with intention, not a template.</span>
+        <a href="#contact">Get in Touch ↗</a>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.main-nav');
+
+      toggle?.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+        nav?.classList.toggle('is-open', open);
+      });
+
+      nav?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('is-open');
+          toggle?.setAttribute('aria-expanded', 'false');
+        });
+      });
+    </script>
+  </body>
+</html>
